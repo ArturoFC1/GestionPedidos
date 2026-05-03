@@ -35,6 +35,7 @@ class Platillos:
     
     @property
     def platillos(self):
+        print("--> Menu <--")
         print("N° | Nombre   |   Precio")
         for i, platillo in enumerate(self.lista_platillos,start=1):
             print(f"{i} -> {platillo[0]} | ${platillo[1]}")
@@ -44,4 +45,4 @@ class Platillos:
         if posicion >= 0  and  posicion < len(self.lista_platillos):
             return self.lista_platillos[posicion]
         else:
-            return "Error: No existe el platillo"
+            return False
